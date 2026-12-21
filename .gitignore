@@ -1,0 +1,31 @@
+# 凭证：严禁入库
+config.json
+config.local.json
+config.*.json
+token.json
+tokens.json
+auth.json
+cookies.json
+cookie_store.json
+.env
+.env.*
+!.env.example
+secrets/
+.jaccount*
+
+# 浏览器 / 本地应用配置
+browser-profile/
+obsidian-profile/
+.claudian/
+.obsidian/plugins/
+node_modules/
+
+# 缓存与运行时产物
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+*.bak
+.venv/
+venv/
+.canvas-state/

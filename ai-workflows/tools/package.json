@@ -1,0 +1,12 @@
+{
+  "description": "Pinned local Markmap workflow for the study vault",
+  "dependencies": {
+    "@markmap/cli": "1.1.1"
+  },
+  "name": "bachelor3-ai-mindmap-workflows",
+  "private": true,
+  "version": "1.0.0",
+  "engines": {
+    "node": ">=22"
+  }
+}

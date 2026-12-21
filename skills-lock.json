@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "skills": {
+    "marimo-pair": {
+      "source": "marimo-team/marimo-pair",
+      "commit": "2dfdaf9514e075b86d143856576b4676b7130b14",
+      "sourceType": "github",
+      "skillPath": "skills/marimo-pair/SKILL.md",
+      "computedHash": "207305c4b5c2b736200f60e57d0dede43c1785a577264c467d590559543d9a45"
+    },
+    "retro-marimo-pair": {
+      "source": "marimo-team/marimo-pair",
+      "commit": "2dfdaf9514e075b86d143856576b4676b7130b14",
+      "sourceType": "github",
+      "skillPath": "skills/retro-marimo-pair/SKILL.md",
+      "computedHash": "e3cf49351a42f71bc054b8cfbdcf06ae1ded5bf89d70bab49b81229e4cd7654e"
+    }
+  }
+}

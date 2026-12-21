@@ -1,0 +1,12 @@
+tools/node_modules/
+downloads/
+obsidian-profile/
+browser-profile/
+vault/.obsidian/
+vault/.claude/settings*.json
+vault/.claude/projects/
+vault/.claude/sessions/
+vault/.claudian/
+vault/.codex/
+vault/.env*
+evidence/*.log

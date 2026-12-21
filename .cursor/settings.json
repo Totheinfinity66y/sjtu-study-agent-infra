@@ -1,0 +1,6 @@
+{
+  "python.defaultInterpreterPath": "python",
+  "jupyter.kernels.availableKernelSources": [
+    "local"
+  ]
+}

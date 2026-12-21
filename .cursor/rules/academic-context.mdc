@@ -1,0 +1,66 @@
+---
+description: SJTU Bachelor's 3rd year workspace defaults — canonical export paths, current term context, skill orchestration, privacy policy. Applies to every conversation in this project.
+globs: 
+alwaysApply: true
+---
+
+> ⚠️ **已废弃 — 2026-09-21**
+>
+> 本文件与真实工具链已漂移，**请勿据以执行**，保留仅为历史参考。
+> 操作权威 → `<WORKSPACE>\AGENTS.md`
+>
+> 主要失真点：误称本仓库「NOT a git repo」；域名与凭证路径错误；`$OPENCLAW_HOME` 未定义
+
+
+# SJTU Bachelor's 3rd Year — Workspace Defaults
+
+## User profile
+
+- Shanghai Jiao Tong University (SJTU / 上交), 大三 (Bachelor's 3rd year)
+- Project root: `<WORKSPACE>`
+- Repository conventions: 是 git 仓库（master 分支，基线提交 23cd66e）。大体积视频经 .gitignore 排除；`openclaw-sjtu/` 与 `sjtu-canvas/` 是独立仓库，父仓库不吞并
+
+## Canonical export paths
+
+| 内容类型 | 路径 |
+|---------|------|
+| Canvas 课件 → Markdown | `<WORKSPACE>\course_notes\<course_slug>\<week>-<file_slug>.md` |
+| 水源帖子转储 | `<WORKSPACE>\shuiyuan_topics\topic-<id>-<slug>.md` (+ `.meta.json`) |
+| 课程管理 / 作业状态 | `<WORKSPACE>\.skills/*.md` 已有的高层文档（只读） |
+
+每个转储文件配套 `.meta.json`，记来源 URL、fetch 工具、参数、credibility_notes。
+
+## Skill orchestration
+
+本项目已注册以下 Skill（按 .cursor/skills/ 顺序）：
+
+- `sjtu-academic-assistant` — 默认入口；编排
+- `sjtu-canvas-api` — Canvas REST：courses / ddl / 分数 / files
+- `canvas-file-extract` — 课件 PPTX/PDF/DOCX → Markdown
+- `shuiyuan-search` — 水源搜索
+- `shuiyuan-topic-read` — 水源按 ID 拉帖（含翻页）
+
+接 SJTU 学生相关请求时，**默认优先**用这些 skill 而不是临时拼装脚本。
+
+## Credentials — 严禁落库
+
+绝不在任何 skill / rule / 导出文件 / chat response 中出现：
+
+- Canvas token
+- 水源 auth cookie / token
+- 任何 `Authorization: Bearer ...` 的值
+- 任何 `auth.json` 的 path 之外的 token 内容
+
+引用凭证存放位置时，只写路径：
+- `<WORKSPACE>\openclaw-sjtu\config.json`（profile: `canvas_profiles.student`）
+- `~/.openclaw/skills-data/shuiyuan-discourse/auth.json`
+
+## 网络可达性
+
+- `oc.sjtu.edu.cn` / `shuiyuan.sjtu.edu.cn` — 交大内网或代理可达
+- 出错时如实报 "fetch failed: <status>" — 不要重试超过 2 次
+
+## 现有 .skills/*.md
+
+- 这五个文件（canvas-sync-manager / course-structure-manager / file-validator / homework-manager / sjtu-academic-assistant）属于另一技术栈（codex 风格）的本地参考文档
+- 不要修改或迁移它们；Cursor skill 单独维护在 `.cursor/skills/`

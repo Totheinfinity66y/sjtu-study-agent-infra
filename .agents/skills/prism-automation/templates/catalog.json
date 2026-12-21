@@ -1,0 +1,608 @@
+{
+  "count": 67,
+  "templates": [
+    {
+      "name": "Binding - Competitive",
+      "file": "templates/official/Equations/Binding - Competitive.pzt",
+      "category": "Equations",
+      "format": "pzt",
+      "size": 600998,
+      "sha256": "3431388398bcc2ce378681e1dcc5359fc0d150e5287361e777b697fa354267c2",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Binding - Kinetics",
+      "file": "templates/official/Equations/Binding - Kinetics.pzt",
+      "category": "Equations",
+      "format": "pzt",
+      "size": 1121249,
+      "sha256": "f9886f0ee0a319fe9108404d8d2cde35911c1bdbe9173b9665dd5f6a0dfd33c8",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Binding - Saturation",
+      "file": "templates/official/Equations/Binding - Saturation.pzt",
+      "category": "Equations",
+      "format": "pzt",
+      "size": 1121192,
+      "sha256": "a08e37a137ecfda49b81c625a3ece8463d026f16d27126389274b920deb6d747",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Classic equations from prior versions of Prism",
+      "file": "templates/official/Equations/Classic equations from prior versions of Prism.pzt",
+      "category": "Equations",
+      "format": "pzt",
+      "size": 4085391,
+      "sha256": "663cae0ca723a9dd5ac05d67102366e05df6da3ef67d78ee89f1a21fa5aebf33",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Dose-response - Inhibition",
+      "file": "templates/official/Equations/Dose-response - Inhibition.pzt",
+      "category": "Equations",
+      "format": "pzt",
+      "size": 939854,
+      "sha256": "8264a80bcbef17055a35443ef0836672f54d96661e28fde54be7dba22d8e4211",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Dose-response - Special, X is concentration",
+      "file": "templates/official/Equations/Dose-response - Special, X is concentration.pzt",
+      "category": "Equations",
+      "format": "pzt",
+      "size": 3127074,
+      "sha256": "f72f7dafafa4e0862e1938da75576b9fe5f9a3fac901c0e9b832b91943fe71cf",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Dose-response - Special, X is log(concentration)",
+      "file": "templates/official/Equations/Dose-response - Special, X is log(concentration).pzt",
+      "category": "Equations",
+      "format": "pzt",
+      "size": 1474932,
+      "sha256": "3eabad6ac1544336cbd282843a2a783acf4df3a2c13b2d390b117061fb38ca29",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Dose-response - Stimulation",
+      "file": "templates/official/Equations/Dose-response - Stimulation.pzt",
+      "category": "Equations",
+      "format": "pzt",
+      "size": 1927035,
+      "sha256": "784dc71961192bb0151fbbb662ab1bf5389d2afe3566bca1c3013aed81b177ae",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Enzyme kinetics - Inhibition",
+      "file": "templates/official/Equations/Enzyme kinetics - Inhibition.pzt",
+      "category": "Equations",
+      "format": "pzt",
+      "size": 2333769,
+      "sha256": "fcc6dc3dcc1e3d5038f920f148d22f6c5c3172d5a4c212dc283acf6014ee30b8",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Enzyme kinetics - Velocity as a function of substrate",
+      "file": "templates/official/Equations/Enzyme kinetics - Velocity as a function of substrate.pzt",
+      "category": "Equations",
+      "format": "pzt",
+      "size": 597563,
+      "sha256": "7cf41165b3eb3b45524809c8af57e3ded58ac3ded32e23d6b18a80b241d57032",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Exponential",
+      "file": "templates/official/Equations/Exponential.pzt",
+      "category": "Equations",
+      "format": "pzt",
+      "size": 1100808,
+      "sha256": "921d209ba6fbb01d597eb24942fb2bccf9c87af23414d3d53ecec7ab7dae5def",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Gaussian",
+      "file": "templates/official/Equations/Gaussian.pzt",
+      "category": "Equations",
+      "format": "pzt",
+      "size": 849154,
+      "sha256": "17c9b7dcf0f68770581c30e96618b93ce792287f469e51056a959a2940f22f11",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Growth curves",
+      "file": "templates/official/Equations/Growth curves.pzt",
+      "category": "Equations",
+      "format": "pzt",
+      "size": 1235176,
+      "sha256": "5b53a760c788408b68889bb50bb37e948bde1a22cd35305bf79313d9a1539618",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Linear quadratic curves",
+      "file": "templates/official/Equations/Linear quadratic curves.pzt",
+      "category": "Equations",
+      "format": "pzt",
+      "size": 2950459,
+      "sha256": "fb92c6f735223fcf5bb5e2e83d768c28496969ed6f9b528951d53e92185c024e",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Lines",
+      "file": "templates/official/Equations/Lines.pzt",
+      "category": "Equations",
+      "format": "pzt",
+      "size": 1663955,
+      "sha256": "7de9aea80903fd06df47746c86c32e0648312ef10e88cc861ba522dcccb22a5e",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Polynomial",
+      "file": "templates/official/Equations/Polynomial.pzt",
+      "category": "Equations",
+      "format": "pzt",
+      "size": 1557807,
+      "sha256": "4924fe0fa0429d03320c61b712318f81d6df85f55f3142b3640ac3ac41416422",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Sine waves",
+      "file": "templates/official/Equations/Sine waves.pzt",
+      "category": "Equations",
+      "format": "pzt",
+      "size": 384989,
+      "sha256": "dd96191727c0b5c60eb7bf3bf2896f37f29688ea473e9c1d6a514427aee95597",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Standard curves to interpolate",
+      "file": "templates/official/Equations/Standard curves to interpolate.pzt",
+      "category": "Equations",
+      "format": "pzt",
+      "size": 1358220,
+      "sha256": "3d905ee82bc37fc57fcabfe18b914709fb8c4aa4310f531b96894a47170985d7",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Adjust spacing between bars",
+      "file": "templates/official/Graphs to explore/Adjust spacing between bars.pzt",
+      "category": "Graphs to explore",
+      "format": "pzt",
+      "size": 13398,
+      "sha256": "3a3d4881b3f55de5d932ceaefccecc67653a6076760eba8327644a492b2ae626",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Area fills",
+      "file": "templates/official/Graphs to explore/Area fills.pzt",
+      "category": "Graphs to explore",
+      "format": "pzt",
+      "size": 9898,
+      "sha256": "5ed938de3d369023f67b2effc586f4a0ee7eb4323108bff754d903773d5c6a2c",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Bars extending left and right",
+      "file": "templates/official/Graphs to explore/Bars extending left and right.pzt",
+      "category": "Graphs to explore",
+      "format": "pzt",
+      "size": 8489,
+      "sha256": "7e3fb0ebdfd44ad78678f5096ae1a2b669a6fb6b9c6df5175715f9e7ae3fb370",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Before-after",
+      "file": "templates/official/Graphs to explore/Before-after.pzt",
+      "category": "Graphs to explore",
+      "format": "pzt",
+      "size": 8291,
+      "sha256": "52f19196572b809be477e1a45d4602f73ad25349f6ee046569436e304b2d2b5d",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Bland-Altman plot",
+      "file": "templates/official/Graphs to explore/Bland-Altman plot.pzt",
+      "category": "Graphs to explore",
+      "format": "pzt",
+      "size": 10534,
+      "sha256": "d5cb402cbf26d45798850b8e50c60253dddd0d5e5f9fbc751b80d2fdf0a7744a",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Box and whiskers graph",
+      "file": "templates/official/Graphs to explore/Box and whiskers graph.pzt",
+      "category": "Graphs to explore",
+      "format": "pzt",
+      "size": 9264,
+      "sha256": "df3e558d73b6247df76fbb1df13aefc61e5859ade2a3e3ae1fd3b9b0b05c6866",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Box and whiskers with asterisks",
+      "file": "templates/official/Graphs to explore/Box and whiskers with asterisks.pzt",
+      "category": "Graphs to explore",
+      "format": "pzt",
+      "size": 22416,
+      "sha256": "1917d619e082ad4d83ed5a7307841fce80e7fa9aea178b445b96a294c5322f29",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Bubble Plot",
+      "file": "templates/official/Graphs to explore/Bubble Plot.pzt",
+      "category": "Graphs to explore",
+      "format": "pzt",
+      "size": 89933,
+      "sha256": "69fcf425513be5a123d97179a65d48c7fc457a4a7b7c0e1ac72e72a89eee180a",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Column scatter plot",
+      "file": "templates/official/Graphs to explore/Column scatter plot.pzt",
+      "category": "Graphs to explore",
+      "format": "pzt",
+      "size": 39178,
+      "sha256": "c8233d87e441a1203cedc626ba716983bd9770df28263efc02ef88c83a747b89",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Combine graphs in layout",
+      "file": "templates/official/Graphs to explore/Combine graphs in layout.pzt",
+      "category": "Graphs to explore",
+      "format": "pzt",
+      "size": 24814,
+      "sha256": "6b12278b229e11bbc6a59ec33dbb9ed503152621d2a7aa3695a30d697793730d",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Confidence interval zone by hooking",
+      "file": "templates/official/Graphs to explore/Confidence interval zone by hooking.pzt",
+      "category": "Graphs to explore",
+      "format": "pzt",
+      "size": 13595,
+      "sha256": "06c1b7fa3de873055ac25c206ef291476dabc8c3fb7fa84097b50f778ff99904",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Discontinuous lines",
+      "file": "templates/official/Graphs to explore/Discontinuous lines.pzt",
+      "category": "Graphs to explore",
+      "format": "pzt",
+      "size": 53358,
+      "sha256": "22e6ff21ef3236cb70e012cb2ed0ecd14ff984502df4b1cadac51eb89e8f23dc",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Donut plot",
+      "file": "templates/official/Graphs to explore/Donut plot.pzt",
+      "category": "Graphs to explore",
+      "format": "pzt",
+      "size": 40694,
+      "sha256": "fb2d0e391eba201c1475c02ab9f83d68acafdb9571634dfd8fbd0b14dc38b4b5",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Error bar direction",
+      "file": "templates/official/Graphs to explore/Error bar direction.pzt",
+      "category": "Graphs to explore",
+      "format": "pzt",
+      "size": 129488,
+      "sha256": "2f738235ccc3970a8bb551a4bca4030825d6d783c4436a8dcad73a50ab96378a",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Fitting only a selected range",
+      "file": "templates/official/Graphs to explore/Fitting only a selected range.pzt",
+      "category": "Graphs to explore",
+      "format": "pzt",
+      "size": 16306,
+      "sha256": "2f53bea9a3ecbf24546c6b609615f3057ef1df3ff37d8ce81a3a2c8b94e58354",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Frequency dot plot",
+      "file": "templates/official/Graphs to explore/Frequency dot plot.pzt",
+      "category": "Graphs to explore",
+      "format": "pzt",
+      "size": 15926,
+      "sha256": "a51a9048f46295ddc8c5c952d71b88fa807ed35d50b94cb3f6327235fd467787",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Geometric mean",
+      "file": "templates/official/Graphs to explore/Geometric mean.pzt",
+      "category": "Graphs to explore",
+      "format": "pzt",
+      "size": 17960,
+      "sha256": "11f85fa4ed552b96328235086874c2e53347ae5084c96322fc0735c608499af3",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Grid lines",
+      "file": "templates/official/Graphs to explore/Grid lines.pzt",
+      "category": "Graphs to explore",
+      "format": "pzt",
+      "size": 17403,
+      "sha256": "8b5d3f8e26bb2530c7d5c2362077f60d78b1d397402ec41b203ccbf18afee68f",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Insert a picture",
+      "file": "templates/official/Graphs to explore/Insert a picture.pzt",
+      "category": "Graphs to explore",
+      "format": "pzt",
+      "size": 63304,
+      "sha256": "3a0313f73122a7454b6ceee984e8cf927555d15ee62e6ea8f1630ffae4e226d4",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Layout with 4 graphs",
+      "file": "templates/official/Graphs to explore/Layout with 4 graphs.pzt",
+      "category": "Graphs to explore",
+      "format": "pzt",
+      "size": 305861,
+      "sha256": "548ce65ef9af63c9722071c47c7d22a0a3e53bb7d9b304e996722e2d40d91c85",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Left and right Y axes",
+      "file": "templates/official/Graphs to explore/Left and right Y axes.pzt",
+      "category": "Graphs to explore",
+      "format": "pzt",
+      "size": 12030,
+      "sha256": "d5b9733659686dbed27b4b732d6160c31b67c60abbb1aeb0098b1964a1708f00",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Line between groups",
+      "file": "templates/official/Graphs to explore/Line between groups.pzt",
+      "category": "Graphs to explore",
+      "format": "pzt",
+      "size": 7842,
+      "sha256": "e50961778bac7af1e97108befe3284c216c847e4016c718d4978485cff655cbd",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Overlay graphs in a layout",
+      "file": "templates/official/Graphs to explore/Overlay graphs in a layout.pzt",
+      "category": "Graphs to explore",
+      "format": "pzt",
+      "size": 11089,
+      "sha256": "f3d8b378840f20b41dff981cf3ffd4a61d7e0562286c164f278365f9fc57e083",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Percentage dot plot",
+      "file": "templates/official/Graphs to explore/Percentage dot plot.pzt",
+      "category": "Graphs to explore",
+      "format": "pzt",
+      "size": 7047,
+      "sha256": "9ce2e0b6b5a3e8fb2975e932454b5b736bd9067eba76c3857f65ffec2a3ee2c3",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Pie chart",
+      "file": "templates/official/Graphs to explore/Pie chart.pzt",
+      "category": "Graphs to explore",
+      "format": "pzt",
+      "size": 6995,
+      "sha256": "129b54a4d06274f2ebf5a85ed0dc0bc059cd2f9315c6299df327b1b2f0169e52",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Population pyramid",
+      "file": "templates/official/Graphs to explore/Population pyramid.pzt",
+      "category": "Graphs to explore",
+      "format": "pzt",
+      "size": 8228,
+      "sha256": "289e7f043ee30d2a69b0f0765e72df35ae994849d17dea4e5f6676f9469fcde6",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "QC graph",
+      "file": "templates/official/Graphs to explore/QC graph.pzt",
+      "category": "Graphs to explore",
+      "format": "pzt",
+      "size": 18800,
+      "sha256": "a5be399c13b3eea57b8fda34e4946e7102e4a0d6a563c03b4e26b8b4b9dca89a",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Rainbow scatter",
+      "file": "templates/official/Graphs to explore/Rainbow scatter.pzt",
+      "category": "Graphs to explore",
+      "format": "pzt",
+      "size": 247606,
+      "sha256": "ccbaf4c1af51ecd99a00ab6b1633d262008fee4b44142932c76ebe62ad0cc69f",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Replicates with connected means",
+      "file": "templates/official/Graphs to explore/Replicates with connected means.pzt",
+      "category": "Graphs to explore",
+      "format": "pzt",
+      "size": 8946,
+      "sha256": "2e5a87b06bda9272bb7bc8da7003fca4d89f2d9bd74c8916c986d55479d1a2fa",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Scatter plot with bars",
+      "file": "templates/official/Graphs to explore/Scatter plot with bars.pzt",
+      "category": "Graphs to explore",
+      "format": "pzt",
+      "size": 7543,
+      "sha256": "d2f0493200934c701668e9a848bf9fc079ff5e5a8f3f53f808e8afbbd4074657",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Semitransparent overlapping area fills",
+      "file": "templates/official/Graphs to explore/Semitransparent overlapping area fills.pzt",
+      "category": "Graphs to explore",
+      "format": "pzt",
+      "size": 26708,
+      "sha256": "30b5b056e2d8664a6b8eb612b5b598487bfeeeb9ce0d0b663a0e5a078bbe231e",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Spaghetti plot",
+      "file": "templates/official/Graphs to explore/Spaghetti plot.pzt",
+      "category": "Graphs to explore",
+      "format": "pzt",
+      "size": 25840,
+      "sha256": "0fd4867bb1fe46f55c4242c9ca8babf2d66f3e92c25a9ec7ab87812127b20cd6",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Theoretical curves",
+      "file": "templates/official/Graphs to explore/Theoretical curves.pzt",
+      "category": "Graphs to explore",
+      "format": "pzt",
+      "size": 27701,
+      "sha256": "9d57a2fa856ec9a84dc37340aedaa9f0c57bd9dd607d452940012e1d1ceca9be",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Time line",
+      "file": "templates/official/Graphs to explore/Time line.pzt",
+      "category": "Graphs to explore",
+      "format": "pzt",
+      "size": 25648,
+      "sha256": "0df6fdfdad6fd20a783fdaa6417337b2780112e6c8e4611565fc302ac3bc2d75",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Vector plot",
+      "file": "templates/official/Graphs to explore/Vector plot.pzt",
+      "category": "Graphs to explore",
+      "format": "pzt",
+      "size": 5716,
+      "sha256": "29a47818ab44668a165a929e58917f26e5a2f31e470fed256ec34b34ef6d1fe1",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Volcano plot",
+      "file": "templates/official/Graphs to explore/Volcano plot.pzt",
+      "category": "Graphs to explore",
+      "format": "pzt",
+      "size": 66235,
+      "sha256": "53887087140577f6a2e796a4a53ee28d967c95b4ed79a3a28703bdf2bf3a0729",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "XY Frequency distribution",
+      "file": "templates/official/Graphs to explore/XY Frequency distribution.pzt",
+      "category": "Graphs to explore",
+      "format": "pzt",
+      "size": 11669,
+      "sha256": "fe0bbcd556cce094923830263f5ba9429e6f33968daec4c9d9029a2e53b311c6",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Before-after with error",
+      "file": "templates/official/Graphs with tutorials/Before-after with error.pzt",
+      "category": "Graphs with tutorials",
+      "format": "pzt",
+      "size": 8864,
+      "sha256": "6bbfd52787dee5ab4aa6b6059f567ec305222ab2d1df21b804e5de493c3b11f3",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Combine points and bars",
+      "file": "templates/official/Graphs with tutorials/Combine points and bars.pzt",
+      "category": "Graphs with tutorials",
+      "format": "pzt",
+      "size": 19696,
+      "sha256": "385f0f482d2dc4aed5d5f2cce29b9b74bad003ae79469515a28869133cc30dba",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Confidence bands",
+      "file": "templates/official/Graphs with tutorials/Confidence bands.pzt",
+      "category": "Graphs with tutorials",
+      "format": "pzt",
+      "size": 16072,
+      "sha256": "54984f32dac75165e75765cd34ff06c2074461b2771ab9ff21720f469f960e0c",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Dose-response curves",
+      "file": "templates/official/Graphs with tutorials/Dose-response curves.pzt",
+      "category": "Graphs with tutorials",
+      "format": "pzt",
+      "size": 21851,
+      "sha256": "244f73ec1203a424665fc346f85da54cfe2c5b2f2f14fc5407a11cab432bc798",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Grouped graph spacing",
+      "file": "templates/official/Graphs with tutorials/Grouped graph spacing.pzt",
+      "category": "Graphs with tutorials",
+      "format": "pzt",
+      "size": 9806,
+      "sha256": "2a2f7a479d77f066d9e3790205c6fdf8c4da0644973952bca501c10f03874e62",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Multiple baseline design",
+      "file": "templates/official/Graphs with tutorials/Multiple baseline design.pzt",
+      "category": "Graphs with tutorials",
+      "format": "pzt",
+      "size": 16130,
+      "sha256": "06db85f6f2ba4d29728eefd69f769f8cb4624d5de33fd44cb0926f92c4cdd41d",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Odds ratio (Forest plot)",
+      "file": "templates/official/Graphs with tutorials/Odds ratio (Forest plot).pzt",
+      "category": "Graphs with tutorials",
+      "format": "pzt",
+      "size": 10122,
+      "sha256": "ddd2e30ca8beb4509d84aae238a4cfead82a6ea31261ed1205a2450e70fa3b1c",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Place a gap in an axis",
+      "file": "templates/official/Graphs with tutorials/Place a gap in an axis.pzt",
+      "category": "Graphs with tutorials",
+      "format": "pzt",
+      "size": 19570,
+      "sha256": "a7773f7f6f6e69f6b3e903b88b03f13fad6e2b0db2958d5dc027b3a02fc5fe68",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Points and grouped bars",
+      "file": "templates/official/Graphs with tutorials/Points and grouped bars.pzt",
+      "category": "Graphs with tutorials",
+      "format": "pzt",
+      "size": 9525,
+      "sha256": "87f1e029ecf6db48171e7a57c8d782c6eb6a4f334ee1143856a90942d7d0cd64",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Shading between grid lines",
+      "file": "templates/official/Graphs with tutorials/Shading between grid lines.pzt",
+      "category": "Graphs with tutorials",
+      "format": "pzt",
+      "size": 17071,
+      "sha256": "39b64493451a2259775d0403fc6335bb209d394981f13cdcfab5918639623a3c",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Time scale axis",
+      "file": "templates/official/Graphs with tutorials/Time scale axis.pzt",
+      "category": "Graphs with tutorials",
+      "format": "pzt",
+      "size": 12257,
+      "sha256": "e96c5e382765f655211ab56638cdea6f91721e2f24c3d7c06b8b8032fead490b",
+      "source": "prism-skill-work"
+    },
+    {
+      "name": "Waterfall by nudging",
+      "file": "templates/official/Graphs with tutorials/Waterfall by nudging.pzt",
+      "category": "Graphs with tutorials",
+      "format": "pzt",
+      "size": 91586,
+      "sha256": "d6d00e43af401a91e183fb1ee8b8307f8e49bbaf0873bfd020b13f5e4958ca18",
+      "source": "prism-skill-work"
+    }
+  ]
+}

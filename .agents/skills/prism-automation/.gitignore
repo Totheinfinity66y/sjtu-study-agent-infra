@@ -1,0 +1,12 @@
+# 官方模板二进制：本地解包，不入库
+templates/official/
+
+# 本机 Prism 路径配置（可能含用户名/路径信息）
+prism.local.json
+
+# 测试与示例输出
+tests/_work/
+examples/_out/
+*.log
+__pycache__/
+*.pyc
