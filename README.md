@@ -1,8 +1,26 @@
 # SJTU Study Agent Infra
 
+![Agents](https://img.shields.io/badge/agents-Claude%20Code%20%7C%20Cursor%20%7C%20Codex%20%7C%20Cherry%20Studio-6B4FBB)
+![Platform](https://img.shields.io/badge/platform-Windows%2011-0078D6?logo=windows&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
+![Node](https://img.shields.io/badge/Node.js-%E2%89%A522-339933?logo=node.js&logoColor=white)
+![Canvas](https://img.shields.io/badge/SJTU-Canvas%20LMS-E2231A)
+![Last commit](https://img.shields.io/github/last-commit/Totheinfinity66y/sjtu-study-agent-infra)
+![Stars](https://img.shields.io/github/stars/Totheinfinity66y/sjtu-study-agent-infra?style=flat&label=stars)
+
 > 由本人亲手配置、在交大学习生活中真正跑起来的 **AGENTS 基础设施**：把「查作业、下课件、整资料、做实验图、交作业」交给 AI Agent 按固定规则完成。
 
 这不是一份玩具模板。它来自一个真实运行了一个学期的大学课程资料库（Bachelor3）：`AGENTS.md` 是单一权威入口，配合 skills、编辑器规则和少量本地脚本，让 Claude Code / Cursor / Codex / Cherry Studio 等不同 Agent 在同一套工作区里**知道该做什么、不该做什么、做完怎么验证**。
+
+## English Overview
+
+**SJTU Study Agent Infra** is a personally configured, real-world AGENTS infrastructure for managing university coursework at Shanghai Jiao Tong University. `AGENTS.md` is the single source of truth; skills, editor rules and small local scripts teach AI agents (Claude Code, Cursor, Codex, Cherry Studio) how to check deadlines, archive slides, inspect grades, submit assignments on Canvas — always with human confirmation and Canvas read-back — and turn lecture material into mind maps, Prism figures and signed PDFs.
+
+- **Guarded assignment submission** — restate course / assignment / files / due date, get explicit confirmation, upload, then read back from Canvas.
+- **Read-only by default** — DDL briefs and file scans never write to disk; missing results distinguish network, auth and empty states.
+- **No-overwrite downloads** — temp file + size check + atomic publish into a week-based archive layout.
+- **One rule set, many agents** — shared by Claude Code skills, Cursor rules, Codex-style docs and a Cherry Studio prompt.
+- **Portable** — every local path is a placeholder (`<WORKSPACE>`, `<OPENCLAW_SJTU>`, `<SJTU_PYTHON>`, `<OBSIDIAN_EXE>`) or an environment variable; see [配置](#配置).
 
 ## 它解决什么问题
 
